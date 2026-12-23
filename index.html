@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeFast | Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Type<span>Fast</span>.</h1>
+            <p>Improve your typing. One word at a time.</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span id="wpm">0</span>
+                <small>WPM</small>
+            </div>
+            <div class="stat-card">
+                <span id="accuracy">100%</span>
+                <small>Accuracy</small>
+            </div>
+            <div class="stat-card">
+                <span id="timer">60</span>
+                <small>Seconds</small>
+            </div>
+        </section>
+
+        <section class="test-area">
+            <div class="toolbar">
+                <label for="duration">Test duration</label>
+                <select id="duration">
+                    <option value="15">15 seconds</option>
+                    <option value="30">30 seconds</option>
+                    <option value="60" selected>60 seconds</option>
+                </select>
+            </div>
+
+            <div id="passage" class="passage"></div>
+
+            <textarea
+                id="input"
+                placeholder="Click Start Test and begin typing..."
+                disabled
+                spellcheck="false"
+            ></textarea>
+
+            <div class="actions">
+                <button id="startBtn">Start Test</button>
+                <button id="resetBtn" class="secondary">Reset</button>
+            </div>
+        </section>
+
+        <section id="result" class="result hidden">
+            <h2>Test Completed! 🎉</h2>
+            <p id="resultText"></p>
+            <button id="retryBtn">Try Again</button>
+        </section>
+
+        <footer>
+            <p>Built with ❤️ by TypeFast</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
